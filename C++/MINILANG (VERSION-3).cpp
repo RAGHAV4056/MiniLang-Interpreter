@@ -334,8 +334,8 @@ public:
         if((tokens[0]=="store" || tokens[0]=="set") && tokens.size()==4 && tokens[2]=="as")
         {commandQueue.push(new StoreCommand(tokens[1],tokens[3]));}
         //Display or Print Values
-        else if((tokens[0]=="display" || tokens[0]=="print") && tokens.size()==4)
-        {commandQueue.push(new DisplayCommand(tokens[3]));}
+        else if((tokens[0]=="display" || tokens[0]=="print") && tokens.size()==3)
+        {commandQueue.push(new DisplayCommand(tokens[2]));}
         //Deleting a Variable
         else if(tokens[0]=="delete" && tokens.size()==2)
         {commandQueue.push(new DeleteCommand(tokens[1]));}
@@ -399,7 +399,7 @@ public:
             else if(tokens[0]=="about")
             {cout<<endl<<"========================================="<<endl;
              cout<<"MiniLang Interpreter"<<endl;
-             cout<<"Version : 1.1.0"<<endl;
+             cout<<"Version : 2.0.0"<<endl;
              cout<<"Language : C++"<<endl;
              cout<<"Project Type : Command Based Interpreter"<<endl;
              cout<<"Supports:"<<endl;
@@ -438,7 +438,7 @@ int main()
      interpreter.executeCommands();}
      cout<<"\n===================================================="<<endl;
      cout<<" Thank you for using MiniLang Interpreter"<<endl;
-     cout<<" Version : 1.1.0"<<endl;
+     cout<<" Version : 2.0.0"<<endl;
      cout<<" Interpreter Closed Successfully"<<endl;
      cout<<"===================================================="<<endl;
      return 0;}

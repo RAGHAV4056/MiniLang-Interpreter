@@ -3,19 +3,16 @@
 ### COURSE :-  INTRODUCTION TO OPEN - SOURCE AND DEVELOPMENT
 **CONTRIBUTORS FOR THE PROJECT(NAME ROLL NO.) :-**  
 **1. RAGHAV SHARMA 992501030068**   
-**2. KASHVI BHATIA 992501030086**  
-**3. SIDDHI GOEL 992501030061**  
-**4. YASHIKA KHANDELWAL 992501030088**  
-**5. SUHAANI SINGH 992501030136**  
 ***
 ## PROJECT INFORMATION  
-MiniLang is a lightweight command-based programming language and interpreter developed in C++ for educational purposes. The project demonstrates the core concepts behind programming language design, including lexical analysis, parsing, command interpretation, variable management, and runtime execution. It supports multiple data types, arithmetic operations, string manipulation, comparison operations, and exception handling while following object-oriented programming principles such as abstraction, inheritance, and polymorphism.  
+MiniLang is a lightweight command-based programming language and interpreter developed in C++ as well as another version of it is developed in JAVA for educational purposes. The project demonstrates the core concepts behind programming language design, including lexical analysis, parsing, command interpretation, variable management, and runtime execution. It supports multiple data types, arithmetic operations, string manipulation, comparison operations, and exception handling while following object-oriented programming principles such as abstraction, inheritance, and polymorphism.  
 The project is developed following open-source software development practices using Git and GitHub, emphasizing version control, collaborative development, documentation, and structured project management.
 ***
 ## INSTALLATION  
 **Prerequisites**
 - C++ Compiler (GCC/G++ 11 or later recommended)
 - Git
+- JAVA Environment 
 - Visual Studio Code / Code::Blocks / Any C++ IDE  
 **Clone the Repository**  
 - git clone https://github.com/RAGHAV4056/MiniLang-Interpreter.git
@@ -46,7 +43,7 @@ showvars
 exit  
 ***
 ## Contributing
-This repository is currently being developed as part of an academic open-source software project by a five-member team.  
+This repository is currently being developed as part of an academic open-source software project.  
 During the development phase:  
 - Follow the Git branching workflow.
 - Create feature branches for new functionality.
